@@ -1,0 +1,3 @@
+usr/include/residfp/
+usr/lib/*/libresidfp.so
+usr/lib/*/pkgconfig/libresidfp.pc

@@ -1,0 +1,24 @@
+Source: libresidfp
+Section: sound
+Priority: optional
+Maintainer: Enrico Weigelt <info@metux.net>
+Build-Depends: debhelper (>=11~), pkg-config, libtool, automake, autoconf, autotools-dev
+Standards-Version: 4.7.2
+
+Package: libresidfp0
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Description: SID chip emulation library based on reSID
+ reSIDfp is a SID chip emulation library that provides high-quality
+ emulation of the MOS 6581 and 8580 SID chips used in the Commodore 64.
+
+Package: libresidfp-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, libresidfp0 (= ${binary:Version})
+Description: development files for libresidfp
+ reSIDfp is a SID chip emulation library that provides high-quality
+ emulation of the MOS 6581 and 8580 SID chips used in the Commodore 64.
+ .
+ This package contains the development files (headers, static library).
